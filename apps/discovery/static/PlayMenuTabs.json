@@ -1,0 +1,42 @@
+[
+  {
+    "id": "Highlights",
+    "sectionType": 13,
+    "sectionSubType": "highlights",
+    "source": "Highlights",
+    "sourceMetadata": null,
+    "displayMetadata": "{\"DisplayTitle\":\"Highlights\"}"
+  },
+  {
+    "id": "PlayTabs_Showcase",
+    "sectionType": 13,
+    "sectionSubType": "playtabs_showcase",
+    "source": "CuratedList",
+    "sourceMetadata": "Discovery.PageSource.PlayShowcase",
+    "displayMetadata": "{\"DisplayTitle\":\"Showcase\", \"unsupportedPlatforms\":[]}"
+  },
+  {
+    "id": "PlayTabs_Originals",
+    "sectionType": 13,
+    "sectionSubType": "playtabs_originals",
+    "source": "CuratedList",
+    "sourceMetadata": "Discovery.PageSource.PlayOriginals",
+    "displayMetadata": "{\"DisplayTitle\":\"Originals\", \"unsupportedPlatforms\":[]}"
+  },
+  {
+    "id": "PlayTabs_Explore_SearchButton",
+    "sectionType": 13,
+    "sectionSubType": "playtabs_explore",
+    "source": "CuratedList",
+    "sourceMetadata": "Discovery.PageSource.PlayExplore",
+    "displayMetadata": "{\"DisplayTitle\":\"Search\", \"SearchType\":1}"
+  },
+  {
+    "id": "PlayTabs_Library",
+    "sectionType": 13,
+    "sectionSubType": "playtabs_library",
+    "source": "CuratedList",
+    "sourceMetadata": "Discovery.PageSource.PlayLibrary",
+    "displayMetadata": "{\"DisplayTitle\":\"Saved\", \"unsupportedPlatforms\":[]}"
+  }
+]
